@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Book Haven</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div>
+        <p class="eyebrow">Bookstore</p>
+        <h1 class="site-title">Book Haven</h1>
+      </div>
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#shop">Shop</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="cart-summary">
+        <span class="cart-icon">🛒</span>
+        <span id="cartCount">0</span> books
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero container">
+      <div class="hero-copy">
+        <p class="eyebrow">Discover your next favorite read</p>
+        <h2>Shop bestselling books and curated reading lists.</h2>
+        <p>Browse a warm collection of fiction, nonfiction, and modern classics with easy ordering and helpful suggestions.</p>
+        <div class="hero-actions">
+          <input id="searchInput" type="search" placeholder="Search titles or authors" />
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=900&q=80" alt="Books on table" />
+      </div>
+    </section>
+
+    <section id="shop" class="container shop-section">
+      <div class="section-header">
+        <h2>Featured Books</h2>
+        <p>Hand-picked titles for every reader.</p>
+      </div>
+      <div class="card-grid">
+        <article class="card book-card" data-title="The Midnight Library" data-author="Matt Haig">
+          <h3>The Midnight Library</h3>
+          <p class="book-author">Matt Haig</p>
+          <p class="book-description">A magical story about choices, regret, and second chances.</p>
+          <p class="price">$16.99</p>
+          <button class="add-button">Add to cart</button>
+        </article>
+
+        <article class="card book-card" data-title="Educated" data-author="Tara Westover">
+          <h3>Educated</h3>
+          <p class="book-author">Tara Westover</p>
+          <p class="book-description">A memoir about family, resilience, and finding your own path.</p>
+          <p class="price">$14.50</p>
+          <button class="add-button">Add to cart</button>
+        </article>
+
+        <article class="card book-card" data-title="The Four Winds" data-author="Kristin Hannah">
+          <h3>The Four Winds</h3>
+          <p class="book-author">Kristin Hannah</p>
+          <p class="book-description">An epic story of love and survival during the Great Depression.</p>
+          <p class="price">$18.00</p>
+          <button class="add-button">Add to cart</button>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" class="container about-section">
+      <div class="section-header">
+        <h2>About Book Haven</h2>
+        <p>We celebrate stories, community, and thoughtful reading.</p>
+      </div>
+      <p>Book Haven is a cozy online bookstore designed for readers who love curated collections, honest recommendations, and easy browsing. Whether you want a new novel, a memoir, or a gift for a friend, our shelves are ready.</p>
+    </section>
+
+    <section id="contact" class="container contact-section">
+      <h2>Get in Touch</h2>
+      <p>Send us a message to request a book recommendation or ask about shipping.</p>
+      <form id="contactForm">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" placeholder="Your name" required />
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com" required />
+
+        <label for="messageInput">Message</label>
+        <textarea id="messageInput" name="message" rows="4" placeholder="Ask a question or tell us your favorite genre."></textarea>
+
+        <button type="submit">Send Request</button>
+      </form>
+      <p id="formResponse" class="form-response"></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">Book Haven © 2026 | Curated books for every reader.</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
